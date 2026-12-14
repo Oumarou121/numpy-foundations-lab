@@ -1,4 +1,4 @@
-# Core ML from Scratch in NumPy
+# NumPy Foundations Lab
 
 Linear regression, L2-regularized logistic regression, and a one-hidden-layer MLP with hand-written backpropagation. The core algorithms use NumPy only. The MNIST experiment compares the same 784–128–10 architecture and training split in NumPy and PyTorch.
 
